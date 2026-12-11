@@ -1,0 +1,11 @@
+{
+    "name": "wakiyomart/app",
+    "description": "WakiyoMart native PHP application",
+    "type": "project",
+    "scripts": {
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "php -S localhost:8000"
+        ]
+    }
+}
